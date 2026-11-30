@@ -22,29 +22,29 @@ Sunset: N/A
 
 _______________________________________________________________
 Homer 
-Last update: TonightLow: 28 °FChance SnowShowersMondayHigh: 35 °FSnow Likelythen SnowMonday NightLow: 28 °FRain/Snowthen SnowTuesdayHigh: 32 °FSnow thenRain/SnowTuesday NightLow: 27 °FSnow Likelythen ChanceSnowWednesdayHigh: 37 °FChanceRain/SnowWednesday NightLow: 30 °FRain/SnowThursdayHigh: 40 °FRainThursday NightLow: 28 °FRain/SnowLikely
+Last update: TodayHigh: 34 °FSnowTonightLow: 31 °FRain/Snowthen SnowLikelyTuesdayHigh: 36 °FSnow thenRain/SnowTuesday NightLow: 30 °FChance SnowWednesdayHigh: 37 °FChanceRain/SnowWednesday NightLow: 30 °FCloudy thenRainThursdayHigh: 40 °FRainThursday NightLow: 28 °FRain/SnowLikelyFridayHigh: 36 °FChanceRain/Snow
 
+Today
+Snow. High: 34 °F
 Tonight
-Chance SnowShowers. Low: 28 °F
-Monday
-Snow Likelythen Snow. High: 35 °F
-Monday Night
-Rain/Snowthen Snow. Low: 28 °F
+Rain/Snowthen SnowLikely. Low: 31 °F
 Tuesday
-Snow thenRain/Snow. High: 32 °F
+Snow thenRain/Snow. High: 36 °F
+Tuesday Night
+Chance Snow. Low: 30 °F
 
 ----------------------------------------------------------------------------------------------
 Seward 
-Last update: TonightLow: 25 °FChance SnowShowersMondayHigh: 31 °FSnow ShowersMonday NightLow: 30 °FSnowTuesdayHigh: 31 °FSnowTuesday NightLow: 23 °FSnowWednesdayHigh: 32 °FChance SnowWednesday NightLow: 29 °FHeavy SnowThursdayHigh: 36 °FHeavy SnowThursday NightLow: 28 °FSnow Likely
+Last update: TodayHigh: 31 °FSnowTonightLow: 31 °FSnowTuesdayHigh: 32 °FChance Snowthen SnowTuesday NightLow: 26 °FSnow thenChance SnowWednesdayHigh: 32 °FChance SnowWednesday NightLow: 29 °FCloudy thenHeavy SnowThursdayHigh: 36 °FHeavy SnowThursday NightLow: 28 °FSnow LikelyFridayHigh: 32 °FSnow Likely
 
-Tonight
-Chance SnowShowers. Low: 25 °F
-Monday
-Snow Showers. High: 31 °F
-Monday Night
-Snow. Low: 30 °F
-Tuesday
+Today
 Snow. High: 31 °F
+Tonight
+Snow. Low: 31 °F
+Tuesday
+Chance Snowthen Snow. High: 32 °F
+Tuesday Night
+Snow thenChance Snow. Low: 26 °F
 
 _______________________________________________________________________________
 Western Kenai Peninsula
@@ -57,27 +57,27 @@ N/A
 
 ----------------------------------------------------------------------------------------------
 Anchorage 
-Last update: TonightLow: 17 °FPatchyFreezing FogMondayHigh: 24 °FPartly SunnyMonday NightLow: 22 °FCloudy thenSlight ChanceSnowTuesdayHigh: 25 °FChance Snowthen CloudyTuesday NightLow: 21 °FChance Snowthen SnowWednesdayHigh: 29 °FChance Snowthen MostlyCloudyWednesday NightLow: 23 °FMostly Cloudythen SnowLikelyThursdayHigh: 35 °FRain/SnowLikelyThursday NightLow: 24 °FRain/SnowLikely thenChance Snow
+Last update: TodayHigh: 24 °FMostly CloudyTonightLow: 24 °FCloudyTuesdayHigh: 29 °FCloudyTuesday NightLow: 25 °FSnowWednesdayHigh: 29 °FChance Snowthen MostlyCloudyWednesday NightLow: 23 °FMostly Cloudythen SnowLikelyThursdayHigh: 35 °FRain/SnowLikelyThursday NightLow: 24 °FRain/SnowLikely thenChance SnowFridayHigh: 32 °FChance Snowthen MostlyCloudy
 
+Today
+Mostly Cloudy. High: 24 °F
 Tonight
-PatchyFreezing Fog. Low: 17 °F
-Monday
-Partly Sunny. High: 24 °F
-Monday Night
-Cloudy thenSlight ChanceSnow. Low: 22 °F
+Cloudy. Low: 24 °F
 Tuesday
-Chance Snowthen Cloudy. High: 25 °F
+Cloudy. High: 29 °F
+Tuesday Night
+Snow. Low: 25 °F
 
 ___________________________________________
 Coastal Waters Forecast
 National Weather Service Anchorage Alaska
-07:05 AM Monday November 30 2026
-FZAK51 PAFC 292314
+08:57 PM Monday November 30 2026
+FZAK51 PAFC 301154
 CWFAER
 
 Coastal Waters Forecast
 National Weather Service Anchorage Alaska
-214 PM AKST Sun Nov 29 2026
+254 AM AKST Mon Nov 30 2026
 
 Coastal Waters Forecast for the Northern Gulf of Alaska Coast
 up to 100 nm out including Kodiak Island and Cook Inlet.
@@ -86,408 +86,410 @@ Wind forecasts reflect the predominant speed and direction
 expected. Sea forecasts represent an average of the highest
 one-third of the combined wind wave and swell height.
 
-PKZ197-301145-
-214 PM AKST Sun Nov 29 2026
+PKZ197-010015-
+254 AM AKST Mon Nov 30 2026
 .SYNOPSIS FOR THE NORTH GULF COAST+KODIAK ISLAND WATERS+
 COOK INLET...
-A 1004 mb low 40 nm SW of Akhiok dissipates through Sun 
-afternoon. A front from a Bering low enters the western Gulf Mon 
-afternoon. A 984 mb low forms along the front 30 nm W of Akhiok 
-Mon afternoon and moves to 30 nm S of Seward at 985 mb Tue 
-afternoon.
+
+A front from a Bering low enters the western Gulf Mon afternoon. 
+A 983 mb low forms along the front 90 nm SW of Kodiak City by Mon
+afternoon and continues to 80 nm S of Seward at 986 mb by Tue 
+morning before migrating inland by Tue afternoon.
 
 $$
 
-PKZ710-301145-
+PKZ710-010015-
 Cape Suckling to Gravel Point out to 15 NM-
-214 PM AKST Sun Nov 29 2026
+254 AM AKST Mon Nov 30 2026
 
-...SMALL CRAFT ADVISORY MONDAY NIGHT...
+...GALE WARNING TUESDAY...
 
-.TONIGHT...NE wind 15 kt. Seas 6 ft.
-.MON...E wind 20 kt. Seas 6 ft.
-.MON NIGHT...E wind 25 kt. Seas 8 ft. Rain with snow.
-.TUE...E wind 35 kt. Seas 11 ft.
-.TUE NIGHT...SW wind 20 kt. Seas 13 ft.
-.WED THROUGH THU...S wind 40 kt. Seas 15 ft.
-.FRI...SE wind 15 kt. Seas 11 ft.
+.TODAY...E wind 15 kt increasing to 25 kt in the afternoon. Seas
+6 ft.
+.TONIGHT...E wind 30 kt. Seas 9 ft. Rain and snow.
+.TUE...E wind 35 kt. Seas 11 ft. Rain.
+.TUE NIGHT...S wind 20 kt. Seas 9 ft.
+.WED...SE wind 45 kt. Seas 11 ft.
+.THU...SE wind 45 kt. Seas 17 ft.
+.FRI...SE wind 15 kt. Seas 13 ft.
 
 $$
 
-PKZ711-301145-
+PKZ711-010015-
 Gravel Point to Cape Cleare out to 15 NM-
-214 PM AKST Sun Nov 29 2026
+254 AM AKST Mon Nov 30 2026
 
-...SMALL CRAFT ADVISORY MONDAY NIGHT...
+...GALE WARNING TUESDAY...
 
-.TONIGHT...E wind 15 kt. Seas 6 ft.
-.MON...SE wind 20 kt. Seas 5 ft.
-.MON NIGHT...SE wind 25 kt. Seas 8 ft. Rain showers.
-.TUE...SE wind 35 kt. Seas 12 ft.
-.TUE NIGHT...SW wind 30 kt. Seas 12 ft.
-.WED THROUGH THU...S wind 40 kt. Seas 16 ft.
-.FRI...S wind 15 kt. Seas 9 ft.
+.TODAY...E wind 15 kt becoming SE 25 kt in the afternoon. Seas 5
+ft.
+.TONIGHT...SE wind 30 kt. Seas 10 ft. Rain showers.
+.TUE...SE wind 35 kt becoming S 25 kt in the afternoon. Seas 11
+ft.
+.TUE NIGHT...SW wind 25 kt. Seas 10 ft.
+.WED...S wind 40 kt. Seas 12 ft.
+.THU...S wind 40 kt. Seas 17 ft.
+.FRI...S wind 15 kt. Seas 12 ft.
 
 $$
 
-PKZ712-301145-
+PKZ712-010015-
 Cape Suckling to Cape Cleare from 15 to 75 NM-
-214 PM AKST Sun Nov 29 2026
+254 AM AKST Mon Nov 30 2026
 
-...SMALL CRAFT ADVISORY MONDAY NIGHT...
+...SMALL CRAFT ADVISORY TONIGHT AND TUESDAY...
 
-.TONIGHT...SE wind 15 kt. Seas 7 ft.
-.MON...SE wind 15 kt. Seas 7 ft.
-.MON NIGHT...SE wind 30 kt. Seas 8 ft. Rain.
-.TUE...SE wind 30 kt. Seas 12 ft.
-.TUE NIGHT...SW wind 25 kt. Seas 15 ft.
-.WED...S wind 35 kt. Seas 15 ft.
-.THU...S wind 35 kt. Seas 20 ft.
-.FRI...SW wind 20 kt. Seas 13 ft.
+.TODAY...SE wind 20 kt. Seas 7 ft.
+.TONIGHT...SE wind 30 kt. Seas 11 ft. Rain.
+.TUE...S wind 30 kt. Seas 12 ft.
+.TUE NIGHT...SW wind 25 kt. Seas 11 ft.
+.WED THROUGH THU...S wind 35 kt. Seas 16 ft.
+.FRI...S wind 20 kt. Seas 15 ft.
 
 $$
 
-PKZ715-301145-
+PKZ715-010015-
 Cape Cleare to Gore Point out to 15 NM-
-214 PM AKST Sun Nov 29 2026
+254 AM AKST Mon Nov 30 2026
 
-...SMALL CRAFT ADVISORY MONDAY NIGHT...
+...SMALL CRAFT ADVISORY THROUGH TUESDAY...
 
-.TONIGHT...E wind 15 kt. Seas 5 ft. Rain showers and snow showers.
-.MON...SE wind 20 kt. Seas 5 ft. Rain.
-.MON NIGHT...SE wind 25 kt. Seas 8 ft. Rain.
-.TUE...SE wind 25 kt. Seas 9 ft.
-.TUE NIGHT...SW wind 30 kt. Seas 10 ft.
-.WED...SE wind 35 kt. Seas 12 ft.
-.THU...SW wind 30 kt. Seas 18 ft.
-.FRI...NW wind 15 kt. Seas 9 ft.
+.TODAY...SE wind 25 kt. Seas 6 ft.
+.TONIGHT...E wind 30 kt. Seas 9 ft. Rain.
+.TUE...NE wind 20 kt becoming S 25 kt in the afternoon. Seas 9 ft.
+.TUE NIGHT...SW wind 25 kt. Seas 8 ft.
+.WED...SE wind 35 kt. Seas 15 ft.
+.THU...SW wind 30 kt. Seas 15 ft.
+.FRI...SW wind 15 kt. Seas 11 ft.
 
 $$
 
-PKZ716-301145-
+PKZ716-010015-
 Cape Cleare to Gore Point from 15 to 75 NM-
-214 PM AKST Sun Nov 29 2026
+254 AM AKST Mon Nov 30 2026
 
-...SMALL CRAFT ADVISORY MONDAY NIGHT...
+...SMALL CRAFT ADVISORY THROUGH TUESDAY...
 
-.TONIGHT...SE wind 15 kt. Seas 6 ft.
-.MON...SE wind 20 kt. Seas 6 ft.
-.MON NIGHT...SE wind 30 kt. Seas 9 ft. Rain.
-.TUE AND TUE NIGHT...SW wind 30 kt. Seas 13 ft.
-.WED...S wind 40 kt. Seas 13 ft.
-.THU...SW wind 30 kt. Seas 19 ft.
-.FRI...SW wind 20 kt. Seas 9 ft.
+.TODAY...SE wind 15 kt increasing to 25 kt in the afternoon. Seas
+7 ft.
+.TONIGHT...SE wind 30 kt. Seas 10 ft. Rain.
+.TUE...SW wind 30 kt. Seas 11 ft.
+.TUE NIGHT...SW wind 25 kt. Seas 10 ft.
+.WED...S wind 40 kt. Seas 17 ft.
+.THU...SW wind 30 kt. Seas 17 ft.
+.FRI...S wind 20 kt. Seas 13 ft.
 
 $$
 
-PKZ714-301145-
+PKZ714-010015-
 Resurrection Bay-
-214 PM AKST Sun Nov 29 2026
+254 AM AKST Mon Nov 30 2026
 
-.TONIGHT...N wind 10 kt in the evening becoming variable less than
-10 kt. Seas 2 ft.
-.MON...Variable wind less than 10 kt. Seas 2 ft. Snow showers and
-rain.
-.MON NIGHT...S wind 10 kt becoming E after midnight. Seas 2 ft.
-Rain.
-.TUE...N wind 15 kt. Seas 3 ft.
-.TUE NIGHT...N wind 10 kt. Seas 2 ft.
+.TODAY...Variable wind less than 10 kt becoming S 15 kt in the
+afternoon. Gusts to 25 kt in the afternoon. Seas 3 ft. Rain with 
+snow showers.
+.TONIGHT...S wind 15 kt in the evening becoming variable less than
+10 kt. Gusts to 25 kt in the evening. Seas 3 ft. Rain.
+.TUE...N wind 10 kt. Seas 2 ft. Rain.
+.TUE NIGHT...S wind 10 kt. Seas 2 ft.
 .WED THROUGH THU...Variable wind 10 kt. Seas 2 ft.
 .FRI...N wind 10 kt. Seas 2 ft.
 
 $$
 
-PKZ724-301145-
+PKZ724-010015-
 Northwest Prince William Sound-
-214 PM AKST Sun Nov 29 2026
+254 AM AKST Mon Nov 30 2026
 
-...SMALL CRAFT ADVISORY MONDAY NIGHT...
+...SMALL CRAFT ADVISORY TONIGHT AND TUESDAY...
 
-.TONIGHT...NE wind 10 kt. Seas 2 ft.
-.MON...NE wind 15 kt. Seas 3 ft. Snow showers and rain showers.
-.MON NIGHT...E wind 25 kt. Seas 4 ft. Rain and snow.
-.TUE...NE wind 25 kt. Seas 4 ft.
-.TUE NIGHT...E wind 20 kt. Seas 4 ft.
-.WED THROUGH THU...SE wind 30 kt. Seas 7 ft.
-.FRI...NE wind 10 kt. Seas 2 ft.
+.TODAY...E wind 20 kt. Seas 4 ft. Snow.
+.TONIGHT...E wind 30 kt. Seas 7 ft. Rain and snow.
+.TUE...NE wind 30 kt. Seas 7 ft. Rain and snow.
+.TUE NIGHT...SE wind 20 kt. Seas 4 ft.
+.WED THROUGH THU...E wind 35 kt. Seas 9 ft.
+.FRI...E wind 10 kt. Seas 2 ft.
 
 $$
 
-PKZ725-301145-
+PKZ725-010015-
 Central and Eastern Prince William Sound-
-214 PM AKST Sun Nov 29 2026
+254 AM AKST Mon Nov 30 2026
 
-...SMALL CRAFT ADVISORY MONDAY NIGHT...
+...GALE WARNING TUESDAY...
 
-.TONIGHT...E wind 10 kt. Seas 2 ft.
-.MON...E wind 15 kt. Seas 3 ft.
-.MON NIGHT...E wind 25 kt. Seas 6 ft. Rain and snow.
-.TUE...E wind 35 kt. Seas 9 ft.
-.TUE NIGHT...SE wind 25 kt. Seas 6 ft.
-.WED THROUGH THU...SE wind 35 kt. Seas 9 ft.
+.TODAY...E wind 15 kt increasing to 25 kt in the afternoon. Seas
+2 ft building to 4 ft in the afternoon. Rain showers.
+.TONIGHT...E wind 30 kt. Seas 7 ft. Rain and snow.
+.TUE...E wind 35 kt. Seas 9 ft. Rain.
+.TUE NIGHT...S wind 20 kt. Seas 3 ft.
+.WED THROUGH THU...SE wind 40 kt. Seas 9 ft.
 .FRI...SE wind 15 kt. Seas 2 ft.
 
 $$
 
-PKZ726-301145-
+PKZ726-010015-
 Southwest Prince William Sound-
-214 PM AKST Sun Nov 29 2026
+254 AM AKST Mon Nov 30 2026
 
-.TONIGHT...NE wind 10 kt. Seas 2 ft. Rain showers.
-.MON...E wind 15 kt. Seas 2 ft. Rain showers with snow showers.
-.MON NIGHT...SE wind 20 kt. Seas 4 ft. Rain showers.
-.TUE...E wind 35 kt. Seas 7 ft.
+...SMALL CRAFT ADVISORY TONIGHT AND TUESDAY...
+
+.TODAY...E wind 20 kt. Seas 3 ft. Rain showers.
+.TONIGHT...SE wind 25 kt. Seas 4 ft building to 6 ft after
+midnight.
+Rain showers.
+.TUE...E wind 30 kt. Seas 6 ft subsiding to 4 ft in the afternoon.
+Rain.
 .TUE NIGHT...S wind 20 kt. Seas 4 ft.
-.WED THROUGH THU...S wind 30 kt. Seas 7 ft.
-.FRI...W wind 15 kt. Seas 2 ft.
+.WED THROUGH THU...S wind 35 kt. Seas 9 ft.
+.FRI...SW wind 15 kt. Seas 2 ft.
 
 $$
 
-PKZ720-301145-
+PKZ720-010015-
 Port of Valdez-
-214 PM AKST Sun Nov 29 2026
+254 AM AKST Mon Nov 30 2026
 
-.TONIGHT...Variable wind less than 10 kt. Seas 2 ft.
-.MON...Variable wind less than 10 kt becoming NE 10 kt in the
+.TODAY...Variable wind less than 10 kt becoming NE 10 kt in the
 afternoon. Seas 2 ft.
-.MON NIGHT...NE wind 10 kt. Seas 2 ft. Snow.
-.TUE AND TUE NIGHT...NE wind 10 kt. Seas 2 ft.
+.TONIGHT...NE wind 10 kt. Seas 2 ft. Snow.
+.TUE...NE wind 10 kt. Seas 2 ft. Snow and rain.
+.TUE NIGHT...Variable wind less than 10 kt. Seas 2 ft.
 .WED...Variable wind less than 10 kt. Seas 2 ft.
 .THU...E wind 15 kt. Seas 3 ft.
 .FRI...Variable wind less than 10 kt. Seas 2 ft.
 
 $$
 
-PKZ721-301145-
+PKZ721-010015-
 Valdez Narrows-
-214 PM AKST Sun Nov 29 2026
+254 AM AKST Mon Nov 30 2026
 
-...SMALL CRAFT ADVISORY THROUGH MONDAY NIGHT...
+...SMALL CRAFT ADVISORY THROUGH TUESDAY...
 
-.TONIGHT...N wind 25 kt. Seas 3 ft. Freezing spray.
-.MON...N wind 25 kt. Seas 3 ft. Freezing spray.
-.MON NIGHT...N wind 25 kt. Seas 3 ft. Snow.
-.TUE...N wind 25 kt. Seas 3 ft.
-.TUE NIGHT...N wind 20 kt. Seas 3 ft.
-.WED...NE wind 20 kt. Seas 3 ft.
-.THU THROUGH FRI...NE wind 10 kt. Seas 2 ft.
+.TODAY...N wind 25 kt. Seas 3 ft. Freezing spray.
+.TONIGHT...N wind 25 kt. Seas 3 ft. Snow.
+.TUE...N wind 30 kt. Seas 3 ft. Rain and snow.
+.TUE NIGHT...N wind 10 kt. Seas 2 ft.
+.WED THROUGH FRI...NE wind 10 kt. Seas 2 ft.
 
 $$
 
-PKZ722-301145-
+PKZ722-010015-
 Valdez Arm-
-214 PM AKST Sun Nov 29 2026
+254 AM AKST Mon Nov 30 2026
 
-.TONIGHT...NE wind 15 kt. Seas 3 ft.
-.MON...NE wind 20 kt. Seas 4 ft.
-.MON NIGHT...NE wind 20 kt. Seas 4 ft. Snow and rain.
-.TUE AND TUE NIGHT...NE wind 20 kt. Seas 4 ft.
+...SMALL CRAFT ADVISORY TUESDAY...
+
+.TODAY...NE wind 15 kt. Seas 3 ft. Snow.
+.TONIGHT...NE wind 20 kt. Seas 4 ft. Snow and rain.
+.TUE...NE wind 25 kt. Seas 5 ft. Rain and snow.
+.TUE NIGHT...SE wind 15 kt. Seas 3 ft.
 .WED...NE wind 15 kt. Seas 3 ft.
 .THU...SE wind 20 kt. Seas 3 ft.
 .FRI...NE wind 10 kt. Seas 2 ft.
 
 $$
 
-PKZ723-301145-
+PKZ723-010015-
 Passage Canal-
-214 PM AKST Sun Nov 29 2026
+254 AM AKST Mon Nov 30 2026
 
-.TONIGHT...Variable wind less than 10 kt. Seas 2 ft. Patchy
-freezing fog.
-.MON...E wind 10 kt. Seas 2 ft. Snow showers.
-.MON NIGHT...E wind 20 kt. Seas 3 ft. Rain and snow.
-.TUE...E wind 20 kt. Seas 3 ft.
-.TUE NIGHT...NE wind 10 kt. Seas 2 ft.
+.TODAY...Variable wind less than 10 kt early becoming E 15 kt. Seas 
+2 ft. Snow.
+.TONIGHT...E wind 20 kt. Gusts to 35 kt. Seas 3 ft. Snow and rain.
+.TUE...E wind 20 kt. Gusts to 30 kt in the morning. Seas 3 ft. Rain 
+and snow.
+.TUE NIGHT...Variable wind up to 15 kt. Seas 2 ft.
 .WED THROUGH THU...E wind 10 kt. Seas 2 ft.
 .FRI...Variable wind less than 10 kt. Seas 2 ft.
 
 $$
 
-PKZ730-301145-
+PKZ730-010015-
 West of Barren Islands Including Kamishak Bay-
-214 PM AKST Sun Nov 29 2026
+254 AM AKST Mon Nov 30 2026
 
-...SMALL CRAFT ADVISORY THROUGH MONDAY NIGHT...
+...SMALL CRAFT ADVISORY THROUGH TONIGHT...
 
-.TONIGHT...E wind 25 kt. Seas 5 ft.
-.MON...SE wind 25 kt. Seas 7 ft. Rain and snow.
-.MON NIGHT...E wind 30 kt becoming NE 20 kt after midnight. Seas
-8 ft. Rain and snow.
-.TUE...NE wind 20 kt. Seas 8 ft.
-.TUE NIGHT...W wind 20 kt. Seas 5 ft.
+.TODAY...SE wind 30 kt. Seas 8 ft. Rain with snow.
+.TONIGHT...SE wind 30 kt becoming NW 25 kt after midnight. Seas
+9 ft. Rain and snow.
+.TUE...NE wind 20 kt. Seas 5 ft.
+.TUE NIGHT...SW wind 20 kt. Seas 5 ft.
 .WED...SE wind 45 kt. Seas 10 ft.
-.THU...S wind 25 kt. Seas 6 ft.
-.FRI...W wind 15 kt. Seas 3 ft.
+.THU...S wind 25 kt. Seas 7 ft.
+.FRI...SE wind 15 kt. Seas 3 ft.
 
 $$
 
-PKZ731-301145-
+PKZ731-010015-
 Barren Islands East-
-214 PM AKST Sun Nov 29 2026
+254 AM AKST Mon Nov 30 2026
 
-...SMALL CRAFT ADVISORY MONDAY AND MONDAY NIGHT...
+...SMALL CRAFT ADVISORY THROUGH TONIGHT...
 
-.TONIGHT...SE wind 15 kt. Seas 5 ft.
-.MON...SE wind 20 kt increasing to 30 kt in the afternoon. Seas
-6 ft. Rain.
-.MON NIGHT...SE wind 30 kt becoming E 15 kt after midnight. Seas
-7 ft. Rain.
-.TUE...SW wind 25 kt. Seas 7 ft.
+.TODAY...SE wind 20 kt increasing to 30 kt in the afternoon. Seas
+8 ft. Rain.
+.TONIGHT...SE wind 30 kt becoming NW 25 kt after midnight. Seas
+10 ft. Rain.
+.TUE...SW wind 20 kt. Seas 7 ft.
 .TUE NIGHT...SW wind 20 kt. Seas 7 ft.
-.WED...SE wind 45 kt. Seas 11 ft.
-.THU...SW wind 25 kt. Seas 13 ft.
-.FRI...SW wind 15 kt. Seas 6 ft.
+.WED...SE wind 45 kt. Seas 13 ft.
+.THU...S wind 25 kt. Seas 13 ft.
+.FRI...S wind 15 kt. Seas 7 ft.
 
 $$
 
-PKZ733-301145-
+PKZ733-010015-
 Gore Point to Marmot Island from 15 to 80 NM-
-214 PM AKST Sun Nov 29 2026
+254 AM AKST Mon Nov 30 2026
 
-...SMALL CRAFT ADVISORY MONDAY AND MONDAY NIGHT...
+...SMALL CRAFT ADVISORY THROUGH TUESDAY...
 
-.TONIGHT...SE wind 15 kt. Seas 6 ft.
-.MON...SE wind 15 kt becoming S 25 kt in the afternoon. Seas 7 ft.
-.MON NIGHT...SE wind 30 kt becoming SW 15 kt after midnight. Seas
-9 ft. Rain.
-.TUE AND TUE NIGHT...SW wind 30 kt. Seas 13 ft.
-.WED...S wind 45 kt. Seas 13 ft.
-.THU...SW wind 25 kt. Seas 23 ft.
-.FRI...SW wind 20 kt. Seas 10 ft.
+.TODAY...SE wind 20 kt becoming S 30 kt in the afternoon. Seas 5
+ft building to 9 ft in the afternoon. Rain.
+.TONIGHT...SE wind 30 kt becoming W 25 kt after midnight. Seas
+11 ft. Rain.
+.TUE...SW wind 25 kt. Seas 11 ft.
+.TUE NIGHT...SW wind 25 kt. Seas 11 ft.
+.WED...S wind 45 kt. Seas 17 ft.
+.THU...SW wind 30 kt. Seas 17 ft.
+.FRI...S wind 20 kt. Seas 13 ft.
 
 $$
 
-PKZ732-301145-
+PKZ732-010015-
 Marmot Island to Sitkinak out to 15 NM-
-214 PM AKST Sun Nov 29 2026
+254 AM AKST Mon Nov 30 2026
 
-...SMALL CRAFT ADVISORY MONDAY AND MONDAY NIGHT...
+...SMALL CRAFT ADVISORY THROUGH TUESDAY...
 
-.TONIGHT...Variable wind 10 kt. Seas 6 ft.
-.MON...S wind 30 kt. Seas 8 ft. Rain.
-.MON NIGHT...SW wind 25 kt. Seas 9 ft. Rain showers.
-.TUE AND TUE NIGHT...SW wind 25 kt. Seas 11 ft.
-.WED...S wind 40 kt. Seas 17 ft.
-.THU...SW wind 30 kt. Seas 20 ft.
-.FRI...SW wind 20 kt. Seas 9 ft.
+.TODAY...S wind 30 kt. Seas 7 ft building to 12 ft in the
+afternoon. Rain.
+.TONIGHT...W wind 30 kt diminishing to 20 kt after midnight. Seas
+12 ft.
+.TUE...SW wind 30 kt. Seas 10 ft.
+.TUE NIGHT...SW wind 25 kt. Seas 10 ft.
+.WED...S wind 40 kt. Seas 13 ft.
+.THU...SW wind 30 kt. Seas 14 ft.
+.FRI...S wind 15 kt. Seas 12 ft.
 
 $$
 
-PKZ734-301145-
+PKZ734-010015-
 Marmot Island To Sitkinak from 15 to 85 NM-
-214 PM AKST Sun Nov 29 2026
+254 AM AKST Mon Nov 30 2026
 
-...GALE WARNING MONDAY...
+...GALE WARNING TODAY...
 
-.TONIGHT...S wind 15 kt. Seas 9 ft.
-.MON...S wind 35 kt. Seas 10 ft. Rain.
-.MON NIGHT...SW wind 30 kt. Seas 12 ft.
-.TUE...SW wind 30 kt. Seas 16 ft.
-.TUE NIGHT...SW wind 25 kt. Seas 16 ft.
-.WED...S wind 45 kt. Seas 28 ft.
-.THU...SW wind 30 kt. Seas 28 ft.
-.FRI...SW wind 20 kt. Seas 14 ft.
+.TODAY...S wind 35 kt. Seas 13 ft. Rain.
+.TONIGHT...W wind 30 kt. Seas 13 ft.
+.TUE...SW wind 30 kt. Seas 15 ft.
+.TUE NIGHT...SW wind 30 kt. Seas 15 ft.
+.WED...S wind 45 kt. Seas 18 ft.
+.THU...SW wind 30 kt. Seas 18 ft.
+.FRI...S wind 20 kt. Seas 16 ft.
 
 $$
 
-PKZ736-301145-
+PKZ736-010015-
 Chiniak Bay-
-214 PM AKST Sun Nov 29 2026
+254 AM AKST Mon Nov 30 2026
 
-...SMALL CRAFT ADVISORY MONDAY...
+...SMALL CRAFT ADVISORY TODAY...
 
-.TONIGHT...SE wind 10 kt. Seas 3 ft.
-.MON...S wind 20 kt increasing to 30 kt in the afternoon. Seas 3
-ft building to 8 ft in the afternoon. Rain.
-.MON NIGHT...SW wind 20 kt. Seas 5 ft subsiding to 3 ft after
-midnight. Rain.
-.TUE...SW wind 15 kt. Seas 3 ft.
-.TUE NIGHT...SW wind 20 kt. Seas 3 ft.
-.WED...S wind 30 kt. Seas 6 ft.
-.THU...SW wind 20 kt. Seas 3 ft.
-.FRI...SW wind 10 kt. Seas 2 ft.
-
-$$
-
-PKZ737-301145-
-Marmot Bay-
-214 PM AKST Sun Nov 29 2026
-
-...SMALL CRAFT ADVISORY MONDAY AND MONDAY NIGHT...
-
-.TONIGHT...SE wind 10 kt. Seas 3 ft.
-.MON...SE wind 25 kt. Seas 4 ft building to 8 ft in the afternoon.
-Rain.
-.MON NIGHT...S wind 25 kt. Seas 7 ft subsiding to 3 ft after
-midnight. Rain.
-.TUE...SW wind 20 kt. Seas 4 ft.
-.TUE NIGHT...SW wind 10 kt. Seas 2 ft.
+.TODAY...S wind 20 kt becoming SE 30 kt in the afternoon. Seas 3
+ft building to 10 ft in the afternoon. Rain.
+.TONIGHT...SW wind 20 kt. Seas 5 ft.
+.TUE...S wind 20 kt. Seas 4 ft.
+.TUE NIGHT...SW wind 15 kt. Seas 3 ft.
 .WED...S wind 30 kt. Seas 7 ft.
 .THU...SW wind 20 kt. Seas 3 ft.
-.FRI...SW wind 10 kt. Seas 2 ft.
+.FRI...S wind 10 kt. Seas 3 ft.
 
 $$
 
-PKZ738-301145-
+PKZ737-010015-
+Marmot Bay-
+254 AM AKST Mon Nov 30 2026
+
+...SMALL CRAFT ADVISORY THROUGH TONIGHT...
+
+.TODAY...SE wind 20 kt increasing to 30 kt in the afternoon. Seas
+6 ft building to 10 ft in the afternoon. Rain.
+.TONIGHT...SW wind 25 kt. Seas 10 ft subsiding to 4 ft after
+midnight.
+.TUE...S wind 15 kt. Seas 3 ft. Rain.
+.TUE NIGHT...SW wind 15 kt. Seas 3 ft.
+.WED...S wind 30 kt. Seas 7 ft.
+.THU...SW wind 20 kt. Seas 3 ft.
+.FRI...S wind 10 kt. Seas 3 ft.
+
+$$
+
+PKZ738-010015-
 Shelikof Strait-
-214 PM AKST Sun Nov 29 2026
+254 AM AKST Mon Nov 30 2026
 
-...SMALL CRAFT ADVISORY MONDAY...
+...SMALL CRAFT ADVISORY TODAY AND TUESDAY...
 
-.TONIGHT...SE wind 20 kt. Seas 4 ft.
-.MON...SE wind 25 kt. Seas 5 ft. Rain.
-.MON NIGHT...W wind 20 kt. Seas 5 ft subsiding to 3 ft after
-midnight. Rain showers.
-.TUE AND TUE NIGHT...SW wind 25 kt. Seas 7 ft.
+.TODAY...SE wind 30 kt. Seas 7 ft. Rain.
+.TONIGHT...W wind 20 kt. Seas 5 ft.
+.TUE...SE wind 30 kt. Seas 8 ft.
+.TUE NIGHT...SW wind 20 kt. Seas 5 ft.
 .WED...SE wind 35 kt. Seas 8 ft.
 .THU...SW wind 30 kt. Seas 7 ft.
-.FRI...SW wind 15 kt. Seas 4 ft.
+.FRI...S wind 15 kt. Seas 3 ft.
 
 $$
 
-PKZ742-301145-
+PKZ742-010015-
 Cook Inlet Kalgin Island to Point Bede-
-214 PM AKST Sun Nov 29 2026
+254 AM AKST Mon Nov 30 2026
 
-...SMALL CRAFT ADVISORY TONIGHT...
+...SMALL CRAFT ADVISORY THROUGH TUESDAY...
 
-.TONIGHT...NE wind 25 kt. Seas 5 ft. Freezing spray.
-.MON...NE wind 20 kt. Seas 4 ft. Snow and rain. Freezing spray.
-.MON NIGHT...NE wind 20 kt. Seas 7 ft. Snow and rain.
-.TUE...N wind 20 kt. Seas 7 ft.
-.TUE NIGHT...SW wind 10 kt. Seas 3 ft.
-.WED...NE wind 30 kt. Seas 7 ft.
-.THU...E wind 25 kt. Seas 5 ft.
+.TODAY...NE wind 25 kt. Seas 5 ft. Snow. Freezing spray.
+.TONIGHT...N wind 30 kt. Seas 7 ft. Snow and rain.
+.TUE...N wind 25 kt. Seas 5 ft. Snow and rain.
+.TUE NIGHT...N wind 20 kt. Seas 4 ft.
+.WED THROUGH THU...E wind 30 kt. Seas 7 ft.
 .FRI...NE wind 10 kt. Seas 2 ft.
 
 $$
 
-PKZ740-301145-
+PKZ740-010015-
 Cook Inlet North of Kalgin Island-
-214 PM AKST Sun Nov 29 2026
+254 AM AKST Mon Nov 30 2026
 
-.TONIGHT...NE wind 20 kt. Seas 3 ft. Freezing spray.
-.MON...NE wind 20 kt. Seas 3 ft. Freezing spray.
-.MON NIGHT...NE wind 20 kt. Seas 4 ft.
-.TUE...NE wind 20 kt. Seas 6 ft.
-.TUE NIGHT...E wind 10 kt. Seas 3 ft.
+...SMALL CRAFT ADVISORY THROUGH TUESDAY...
+
+.TODAY...NE wind 15 kt early increasing to 25 kt. Seas 4 ft. 
+Freezing spray.
+.TONIGHT...NE wind 25 kt. Seas 4 ft building to 6 ft after
+midnight.
+.TUE...NE wind 25 kt. Seas 5 ft. Snow.
+.TUE NIGHT...NE wind 15 kt. Seas 3 ft.
 .WED THROUGH THU...NE wind 30 kt. Seas 8 ft.
 .FRI...NE wind 10 kt. Seas 2 ft.
 
 $$
 
-PKZ741-301145-
+PKZ741-010015-
 Kachemak Bay-
-214 PM AKST Sun Nov 29 2026
+254 AM AKST Mon Nov 30 2026
 
-.TONIGHT...NE wind 10 kt. Seas 2 ft.
-.MON...E wind 10 kt becoming SE 15 kt in the afternoon. Seas 2 ft.
-Snow and rain.
-.MON NIGHT...E wind 15 kt becoming NE 10 kt after midnight. Seas
+...SMALL CRAFT ADVISORY TONIGHT...
+
+.TODAY...SE wind 10 kt early increasing to 20 kt. Seas 3 ft. Rain 
+and snow.
+.TONIGHT...E wind 25 kt becoming NE 15 kt after midnight. Seas 4
+ft subsiding to 2 ft after midnight. Rain and snow.
+.TUE...NW wind 15 kt diminishing to 10 kt in the afternoon. Seas
 2 ft. Rain and snow.
-.TUE...NE wind 15 kt. Seas 2 ft.
-.TUE NIGHT...S wind 10 kt. Seas 2 ft.
-.WED...SE wind 30 kt. Seas 3 ft.
+.TUE NIGHT...SW wind 20 kt. Seas 6 ft.
+.WED...SE wind 30 kt. Seas 5 ft.
 .THU...S wind 15 kt. Seas 2 ft.
 .FRI...Variable wind less than 10 kt. Seas 2 ft.
 
