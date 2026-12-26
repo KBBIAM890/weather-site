@@ -22,29 +22,29 @@ Sunset: N/A
 
 _______________________________________________________________
 Homer 
-Last update: Christmas DayHigh: 31 °FChance SnowShowersTonightLow: 28 °FChance SnowShowers thenChanceRain/SnowSaturdayHigh: 30 °FChance SnowShowersSaturday NightLow: 23 °FPartly CloudySundayHigh: 25 °FMostly SunnySunday NightLow: 18 °FMostly CloudyMondayHigh: 24 °FPartly SunnyMonday NightLow: 15 °FMostly CloudyTuesdayHigh: 26 °FMostly Cloudy
+Last update: OvernightLow: 28 °FRain/SnowLikelySaturdayHigh: 30 °FChance SnowShowersSaturday NightLow: 23 °FPartly CloudySundayHigh: 25 °FMostly SunnySunday NightLow: 18 °FMostly CloudyMondayHigh: 24 °FPartly SunnyMonday NightLow: 15 °FMostly CloudyTuesdayHigh: 25 °FMostly CloudyTuesday NightLow: 18 °FMostly Cloudy
 
-Christmas Day
-Chance SnowShowers. High: 31 °F
-Tonight
-Chance SnowShowers thenChanceRain/Snow. Low: 28 °F
+Overnight
+Rain/SnowLikely. Low: 28 °F
 Saturday
 Chance SnowShowers. High: 30 °F
 Saturday Night
 Partly Cloudy. Low: 23 °F
+Sunday
+Mostly Sunny. High: 25 °F
 
 ----------------------------------------------------------------------------------------------
 Seward 
-Last update: Christmas DayHigh: 29 °FSnow ShowersLikelyTonightLow: 25 °FSnow ShowersLikelySaturdayHigh: 28 °FSnow ShowersLikelySaturday NightLow: 19 °FMostly CloudySundayHigh: 21 °FPartly Sunnythen ChanceSnow ShowersSunday NightLow: 18 °FChance SnowShowers thenMostly CloudyMondayHigh: 24 °FPartly SunnyMonday NightLow: 16 °FMostly Cloudythen ChanceSnowTuesdayHigh: 26 °FChance Snow
+Last update: OvernightLow: 25 °FSnow ShowersSaturdayHigh: 28 °FSnow ShowersLikelySaturday NightLow: 19 °FMostly CloudySundayHigh: 21 °FPartly Sunnythen ChanceSnow ShowersSunday NightLow: 18 °FChance SnowShowers thenMostly CloudyMondayHigh: 24 °FPartly SunnyMonday NightLow: 16 °FMostly CloudyTuesdayHigh: 25 °FChance SnowTuesday NightLow: 20 °FChance Snow
 
-Christmas Day
-Snow ShowersLikely. High: 29 °F
-Tonight
-Snow ShowersLikely. Low: 25 °F
+Overnight
+Snow Showers. Low: 25 °F
 Saturday
 Snow ShowersLikely. High: 28 °F
 Saturday Night
 Mostly Cloudy. Low: 19 °F
+Sunday
+Partly Sunnythen ChanceSnow Showers. High: 21 °F
 
 _______________________________________________________________________________
 Western Kenai Peninsula
@@ -57,10 +57,10 @@ N/A
 
 ----------------------------------------------------------------------------------------------
 Anchorage 
-Last update: TonightLow: 15 °FSlight ChanceSnow Showersthen MostlyCloudySaturdayHigh: 20 °FPartly SunnySaturday NightLow: 7 °FPartly CloudySundayHigh: 11 °FMostly SunnySunday NightLow: 6 °FMostly CloudyMondayHigh: 13 °FMostly SunnyMonday NightLow: 6 °FMostly CloudyTuesdayHigh: 15 °FPartly SunnyTuesday NightLow: 8 °FMostly Cloudy
+Last update: OvernightLow: 15 °FMostly CloudySaturdayHigh: 20 °FPartly SunnySaturday NightLow: 7 °FPartly CloudySundayHigh: 11 °FMostly SunnySunday NightLow: 6 °FMostly CloudyMondayHigh: 13 °FMostly SunnyMonday NightLow: 6 °FMostly CloudyTuesdayHigh: 15 °FPartly SunnyTuesday NightLow: 9 °FMostly Cloudy
 
-Tonight
-Slight ChanceSnow Showersthen MostlyCloudy. Low: 15 °F
+Overnight
+Mostly Cloudy. Low: 15 °F
 Saturday
 Partly Sunny. High: 20 °F
 Saturday Night
@@ -71,7 +71,7 @@ Mostly Sunny. High: 11 °F
 ___________________________________________
 Coastal Waters Forecast
 National Weather Service Anchorage Alaska
-02:48 AM Saturday December 26 2026
+09:32 AM Saturday December 26 2026
 FZAK51 PAFC 252329
 CWFAER
 
